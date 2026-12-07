@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>Igor Babuschkin × YC Lightcone 對談（非官方繁中譯文）</title>
+<meta name="description" content="YC Lightcone × Igor Babuschkin 對談全文繁中譯本；非官方翻譯。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="Igor Babuschkin × YC Lightcone 對談（非官方繁中譯文）">
+<meta property="og:description" content="YC Lightcone × Igor Babuschkin 對談全文繁中譯本；非官方翻譯。">
+<meta property="og:image" content="https://lushinshang.github.io/igor-babuschkin-river/images/og-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Igor Babuschkin × YC Lightcone 對談（非官方繁中譯文）">
+<meta name="twitter:description" content="YC Lightcone × Igor Babuschkin 對談全文繁中譯本；非官方翻譯。">
+<meta name="twitter:image" content="https://lushinshang.github.io/igor-babuschkin-river/images/og-hero.jpg">
+<meta property="og:url" content="https://lushinshang.github.io/igor-babuschkin-river/translation-zh.html">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="章節 1：擁有 AI，而不是租用（00:00）">1·00:00</a></li><li><a href="#sec-2" title="章節 2：成本便宜千倍的微調模型（03:52）">2·03:52</a></li><li><a href="#sec-3" title="章節 3：為什麼微調又划算了（08:14）">3·08:14</a></li><li><a href="#sec-4" title="章節 4：協助企業訓練自家模型（11:30）">4·11:30</a></li><li><a href="#sec-5" title="章節 5：美國開放權重模型之爭（15:19）">5·15:19</a></li><li><a href="#sec-6" title="章節 6：60 天蓋好資料中心（18:31）">6·18:31</a></li><li><a href="#sec-7" title="章節 7：用 agent 招募與開發（22:26）">7·22:26</a></li><li><a href="#sec-8" title="章節 8：人與 agent 怎麼協調（26:14）">8·26:14</a></li><li><a href="#sec-9" title="章節 9：持續學習與個人 AI 的未來（29:46）">9·29:46</a></li><li><a href="#sec-10" title="章節 10：為什麼擁有 AI 很重要（33:46）">10·33:46</a></li><li><a href="#sec-11" title="章節 11：DeepMind 與 OpenAI 的經驗（37:26）">11·37:26</a></li><li><a href="#sec-12" title="章節 12：選對研究押注（41:47）">12·41:47</a></li><li><a href="#sec-13" title="章節 13：用開放模型做資安防禦（44:48）">13·44:48</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">全文譯本（非官方）</p>
+<h1>Igor Babuschkin × YC Lightcone 對談（非官方繁中譯文）</h1>
+<p class="byline">原節目：Y Combinator，2026-12-02　譯本整理：2026-12-08</p>
+</header>
+<main id="main"><article>
+<aside class="note"><p>非官方翻譯，由 AI 模型翻譯與審校，未經人工校稿；英文來源為機器字幕。原節目版權屬 Y Combinator，若有出入以原片為準。</p><p>本頁字幕由 AI 模型處理：翻譯 agy Gemini 4 Hydrogen (Medium)（一批由 Codex gpt-6-luna 接手）、逐章修詞 Claude Sonnet 5.5、聽音校對 agy Gemini 4 Hydrogen (High)；未經人工逐句校稿，英文為機器字幕，仍可能有誤。少數句子的中文依聽音結果修正，與英文機器字幕用字不同。</p></aside>
+<p>原影片：<a href="https://www.youtube.com/watch?v=78uR65ljtUU" target="_blank" rel="noopener noreferrer">Y Combinator，2026-12-02</a></p>
+<p>本機其他頁面：<a href="index.html">深度導讀</a>　<a href="player.html">雙語字幕播放器</a></p>
+<hr>
+<h2 id="sec-1">章節 1：擁有 AI，而不是租用（00:00）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2s" target="_blank" rel="noopener noreferrer">00:02</a> 所以有點像典型的 YC 新創公司，有 2、3 位創辦人，或者可能有一支 5 到 10 人的團隊。我認為這會變得更加普遍，而這些團隊將能與員工數以萬計的公司競爭。如果世界上只有一家公司在打造所有智慧，那其他所有人都得依賴它。我覺得那不是個很理想的未來。要如何分散智慧？要如何讓人們都能使用，讓所有權稍微分散一些？希望我們會有 100 萬個模型。好，謝謝你武裝反抗軍，也謝謝你守護人類未來的安全與自由。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=37s" target="_blank" rel="noopener noreferrer">00:37</a> 好，沒壓力。沒壓力。（笑）歡迎回到新一集的 Lightcone。今天我們邀請到 Igor Babuschkin，他是 River AI 創辦人，之前曾與 Elon Musk 共同創辦 xAI，他曾負責 Grok 1 到 Grok 4 的工程工作，也協助打造 Colossus 超級電腦。在那之前，他協助 DeepMind 展開 AlphaStar 和 AlphaCode 專案，也曾在 OpenAI 的推理團隊工作。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=68s" target="_blank" rel="noopener noreferrer">01:08</a> 他的新公司 River AI 剛募得超過 10 億美元，押注企業和個人應該訓練並擁有自己的模型，而不是向實驗室租用模型。Igor，歡迎來到 Lightcone。謝謝你，Garry。很高興來到這裡。那 River AI 是什麼？為什麼成長這麼快？你們的年度經常性收入（ARR）剛突破 1 億美元。基本上，事情是這樣的：我曾協助不少大型 AI 實驗室訓練模型，包括 DeepMind、OpenAI、xAI，而這背後有一套特定的理念，對吧？</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=99s" target="_blank" rel="noopener noreferrer">01:39</a> 你會蒐集所有這些訓練資料，打造這些大型 Transformer 模型，所有訓練都集中進行，然後透過 API 開放使用，並按 token 收費。我當時覺得這樣算合理。感覺那就是人們應該用來打造這些 AI 的方式。但最近我逐漸發現，這可能不是真正面向未來的模式。也許 10 年後，多數人使用 AI 的方式並不會是這樣。原因有很多。開放權重模型就是其中一個重要原因。它們正變得愈來愈強、愈來愈容易取得，也愈來愈容易使用。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=130s" target="_blank" rel="noopener noreferrer">02:10</a> 現在幾乎每週都有新模型推出，而且比上一個更強。如果把這個趨勢往後推演，就表示人們未來打造和使用 AI 的方式，可能會跟現在大不相同。我認為接下來會是這樣：既然現在可以取得模型權重，世界上任何公司，甚至也許每個人，都能使用並更新它們，對吧？這為個人化開啟了巨大的新可能，也讓你能在公司保有自己的智慧並持續改進，進而形成一個分散式的世界，對吧？</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=164s" target="_blank" rel="noopener noreferrer">02:44</a> 這樣一來，就不會有單一玩家掌握最強大的超級智慧，讓所有人都必須去找它。相反地，每家公司都有自己的專屬 AI，擅長處理他們在意的特定事情。也許有一天，甚至每個人，像你和我，Garry，都會有自己的 AI；這些 AI 的行為各不相同，而且是為了讓我們的生活更好而訓練的。這就是 River AI 的長期願景。而這是個技術問題。目前我們還不太清楚，缺少的環節有哪些。例如，個人化要怎麼實現？</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=194s" target="_blank" rel="noopener noreferrer">03:14</a> 要怎麼有效協助一家公司訓練自己的模型？我們就是要來找出答案。我們已經打造了幾項非常實用的工具，而且我們看到很強的市場動能，愈來愈多公司有興趣把自己的智慧帶進公司內部，採用地端部署、訓練自己的模型並進行微調，包括強化學習；這是目前我們用來改進模型最強大的技術。對，進展還不錯。有不少客戶給了我們正面的回饋。Perplexity AI 是我們的使用者之一，我們正協助他們訓練強大的模型。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=226s" target="_blank" rel="noopener noreferrer">03:46</a> 對，感興趣的人愈來愈多。感覺我們現在真的就只受限於 GPU。Jared 主動做了一個示範，說明用最新的開放權重模型訓練、微調自己的模型有多強大。</p>
+<h2 id="sec-2">章節 2：成本便宜千倍的微調模型（03:52）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=239s" target="_blank" rel="noopener noreferrer">03:59</a> 我昨晚試用了 River AI。我用 river.ai 微調了一個模型。我給你們看看我做了什麼。畫面上有一家真實的 YC 公司，還有一家由 AI 模型生成的虛構 YC 公司。Igor，你想玩玩看嗎？哪一家是真的，哪一家是……這其實真的很難。兩家聽起來都很合理。我覺得 Ladder 感覺比較假。好，我們來看看。喔不。（笑）被機器騙了。它們其實做得滿好的。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=271s" target="_blank" rel="noopener noreferrer">04:31</a> 看來真相比小說還離奇。沒錯。我讓 Claude 試著用兩種方式完成這件事。首先，我讓它用最先進模型生成虛構公司。這裡用的是 Fable 5.2；接著我讓它用 river.ai 微調一個 Qwen 模型，做同樣的事。接著我讓它比較這兩個模型的表現，看看哪個生成的虛構公司更有說服力。結果如下。微調後的 Qwen 35B 實際上比 Claude Fable 5.2 表現更好。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=304s" target="_blank" rel="noopener noreferrer">05:04</a> 沒有好很多，但確實好一些。我認為真正的重點在這裡，也就是兩者的成本差異。所以，即使 Qwen 35B 其實比 Fable 5.2 稍微好一點，它卻便宜 1,000 倍。哇。我想這大概花了 30 分鐘左右的機器時間，但人力時間大概只有 2 分鐘。這差不多就只是一個提示詞。我沒讀任何 River AI 的文件。我根本沒有用這個產品。我就只是叫 Claude 去做，它就做到了，而且便宜 1,000 倍。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=337s" target="_blank" rel="noopener noreferrer">05:37</a> 這滿瘋狂的。完全沒錯。結果發現 agent 其實很擅長自己訓練模型，所以你可以利用這點，來開發你自己的微調、你自己的模型訓練。這是我們在各行各業許多不同公司都看到的情況，因為目前的專有模型都是以通用性為目標訓練的。它們什麼都能做，不管你丟給它們什麼程式設計問題，都必須能夠處理。要訓練出什麼都做得好的模型，其實相當有挑戰性。我們看到的是，如果你有一個狹窄的領域、一件你感興趣或公司正在做的事，</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=369s" target="_blank" rel="noopener noreferrer">06:09</a> 一件你每天都在重複做的事，那麼只要有高品質的訓練資料，微調後的模型往往能勝過最好的專有模型。所以你可以比 Astra 6.2 或 Fable 5.2 更好，這讓很多人感到意外。大家會想：等等，這是白吃的午餐嗎？成果很好，還便宜 100 倍？不過，這在訓練模型的人之間其實滿為人所知的。我想大型 AI 實驗室就是有一點誘因，去訓練這些追求通用性的大型模型。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=399s" target="_blank" rel="noopener noreferrer">06:39</a> 它們對 AGI 和超級智慧感興趣。但這跟為人們提供便宜又有效的智慧，滿足他們各種需求，並不是完全相同的事。你覺得客戶的需求最多出現在哪裡？像是有沒有特定類型的任務或領域，是他們想為此微調自己模型的？對，目前我們執行中最大的專案，是 AI 原生的消費型公司。它們有這樣的生命週期：先證明產品可行，通常是用頂尖的專有模型，我覺得那真的很貴。一開始還可以，因為使用者可能不多。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=430s" target="_blank" rel="noopener noreferrer">07:10</a> 接著你逐步驗證產品，確認它運作良好，愈來愈多人開始使用。突然間，你有了大量使用者，也得支付龐大的 token 帳單，而這就是……人們開始對訓練客製模型感興趣的時候；而且還有更重要的一點，就是你要掌握自己的飛輪。你希望公司能夠獨立，否則，為什麼 OpenAI 或 Anthropic 不能接手，日後做得比你更好呢？所以你要發展自己的專業能力，以及別人無法真正比得上的獨特模型。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=462s" target="_blank" rel="noopener noreferrer">07:42</a> 目前還缺幾個要素，例如合適的資料，而公司本身就有這些資料。你需要大量算力，這是我們能提供的；還需要訓練模型方面的專業知識。哪些事情必須做對？要怎麼真正把這些模型能做到的事，推到最前沿的水準？這就是我們能幫上忙的地方。我們能大幅加快公司的發展進程，提升他們能訓練出的模型能力。而且實際上比你想的便宜得多。所以會比你現在的 LLM 帳單還便宜。（笑）</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=492s" target="_blank" rel="noopener noreferrer">08:12</a> 對，這整個示範花了我 46 美元的 river.ai 額度，來微調這個比 Opus 便宜 1,000 倍的 Qwen 模型。</p>
+<h2 id="sec-3">章節 3：為什麼微調又划算了（08:14）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=500s" target="_blank" rel="noopener noreferrer">08:20</a> 所以在 2023 和 2024 年，很多公司，尤其是資金充裕的公司，都嘗試訓練自己的模型。像是 Harvey 就很有名地花了數百萬美元，訓練自家的 LLM，讓它擅長法律工作。我的理解是，基本上這些公司全都學到了慘痛的教訓，那些嘗試結果是大量浪費時間和金錢。而我們在 2025 年給公司的建議甚至是：別浪費錢訓練自己的模型，直接用前沿模型就好。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=534s" target="_blank" rel="noopener noreferrer">08:54</a> 它很好用。然後到了 2026 年，感覺情勢又翻轉回來了，最近幾個梯次的許多 YC 公司都在訓練自己的模型，就像我做的那樣，很早就開始，甚至在 YC 梯次期間就做。我很好奇，為什麼情勢又反轉了，讓大家很早就自行訓練模型變得更加划算？對，發生了幾件不同的事。其中一個是，coding agent 現在也非常非常擅長訓練模型。以前如果你缺乏所有相關專業知識，要怎麼調整超參數？</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=565s" target="_blank" rel="noopener noreferrer">09:25</a> 又要怎麼用真正有效的方式建立資料集？現在 agent 可以非常快速地替你完成這些事。所以入門門檻比以前低得多。你不必聘請 50 人的團隊，也不必投入鉅額資金才能做到。你可以花一個下午試試看，看看能做到多好，能多接近你目前最愛用的 LLM。這真的很棒。另一個很有幫助的因素，是我們用來開始微調的開放權重模型，</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=595s" target="_blank" rel="noopener noreferrer">09:55</a> 它們愈來愈好，也逐漸達到足以應付大多數任務的程度。所以只要再稍微推進一下，它們在你關心的領域就會變得非常強。我認為這個趨勢會持續下去，對吧？現在市面上的開放權重模型往往是中國的，目前最好的開放權重模型也多半是他們發布的。我認為這種情況會反轉。我們會有強得多的美國開放權重模型，整體來說各方面也會進步很多，直到</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=626s" target="_blank" rel="noopener noreferrer">10:26</a> 你得相當費力，才分得出最好的開放權重模型和最好的專有模型有什麼不同。現在正是開始訓練自有模型的好時機，而且我們看到各行各業都已經有很好的成果。感覺現在有個機會，可以把 River 的微調功能直接整合進 harness。因為，假設以我個人的 OpenClaw 來說，我大概有，我不知道，600 個 skill 之類的。而 skill 基本上代表了你用前沿模型能做到的最好成果，所以我付的是全額費用。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=659s" target="_blank" rel="noopener noreferrer">10:59</a> 現在跑我的……我的 OpenClaw，一年大概要花 10 萬美元。但在 skill 這個層級，有些是排程任務，我每天都會給它回饋，例如：「它有把我的行事曆處理好嗎？它在這裡做的決定對嗎？」接著，所有這些資料都能自動轉化成一個用途專一、便宜得多的模型，也就是說，它不再依賴情境內學習，而是把能力直接寫進模型權重裡。沒錯，情境內學習有其限制。我們看到目前若要真正建立模型，還是得先有訓練模型的意願，</p>
+<h2 id="sec-4">章節 4：協助企業訓練自家模型（11:30）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=695s" target="_blank" rel="noopener noreferrer">11:35</a> 但未來或許就像你說的，harness 本身能在夜間自行更新，或在你使用時持續更新。持續學習和線上強化學習也是非常有趣的研究領域。我們目前還不太知道怎麼把這些做得很好。所以許多研究人員都對這些主題感興趣，而且我們在這方面進展不錯。我預期未來 1 到 2 年內，大家就會找出做好線上學習的方法。想像一下，你的公司有自己的 ChatGPT 或 Claude Code，並部署在地端，</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=728s" target="_blank" rel="noopener noreferrer">12:08</a> 每當團隊成員與模型互動，它就會隨著時間變得更好一點。所以，它不只會適應你偏好的風格，也不只會採納回饋，還會思考如何更好地服務團隊。我還能做些什麼，進一步提升他們的效率？對我來說，這樣的世界比我們所有人都得用同一家公司的 AI 模型好得多。這就是我們想打造的。同時，我們也很有興趣研究如何把這套做法也帶給更傳統的企業。所以我們正與不少 Fortune 500 企業洽談，試圖了解如何為他們建立這樣的飛輪，讓他們擁有隨時間越來越好的自家模型。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=766s" target="_blank" rel="noopener noreferrer">12:46</a> 他們有哪些獨特的問題是 LLM 可以解決的？其實我覺得我們在這方面還相當早期。所以雖然大家對 AI 很興奮，但我認為目前企業裡還沒有很多運作得非常好的這類飛輪，能讓他們透過部署自家的 AI 系統獲得可衡量的實質效益，對吧？所以這也是我們長期有興趣去摸索的方向。那你們的定位在哪裡？我是說 Applied Compute 最近剛被收購了，所以你們跟他們相比定位是什麼，以及其他同樣在讓企業更容易部署開源模型的供應商相比呢？</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=804s" target="_blank" rel="noopener noreferrer">13:24</a> 對，現在如果你跟企業談，問他們需要我們提供什麼才能成功，通常他們會想要大量的人力協助，也就是手把手的全程協助，也許甚至幫他們訓練所有的模型，對吧？然後事後再幫他們部署，這大概是很多人目前的要求。而我們的押注有點不太一樣。我們認為只要有對的工具與對的研究，就能把這個過程中的更多部分自動化。所以最終的目標是，這些公司內部還是要有專人負責改進模型、維護模型，並且也了解模型訓練的運作方式。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=837s" target="_blank" rel="noopener noreferrer">13:57</a> 所以我們不只是想普及自己運行模型的能力，還想傳授怎麼做的知識，有點像給他魚吃不如教他怎麼釣魚。這在今天其實很難，因為企業通常沒有太大信心，會想說：我們真的能訓練自己的模型嗎？這真的有可能嗎？而且正如我們看到的，你只要用 coding agent，在很短的時間內，30 分鐘或 1 小時，其實就能得到相當不錯的結果。所以現在的門檻比大家以為的要低得多。他們遲早會意識到這一點。我想之後會有越來越多公司開始打造自己的模型，而且</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=870s" target="_blank" rel="noopener noreferrer">14:30</a> 你們真的需要教他們怎麼做嗎？還是像 Jared 剛才描述他微調模型的經驗，聽起來就像⋯⋯我不知道，你要自己描述一下嗎？對啊（笑），你們根本不用教我任何東西。我就只是叫 YC 自家的 harness 去微調一個模型。不過我也能想像，如果我做這件事不只是為了個人小專案，而是要作為大公司的核心骨幹，效能非常關鍵的時候，我就需要更了解底層實際上在發生什麼事。沒錯，這有點像 80/20 法則的情況。在真實世界裡，真正需要最多功夫的是那最後一哩。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=901s" target="_blank" rel="noopener noreferrer">15:01</a> 所以如果你經營的是實實在在的業務，必須確保客戶端一切正常運作，那麼取得最後那幾個百分點的效能，或是確保模型在特定輸入下不會出錯，對這些公司來說才是最重要的，而要把這部分做好就是得花多得多的時間。你提到你認為未來會有更多開源模型在美國誕生。</p>
+<h2 id="sec-5">章節 5：美國開放權重模型之爭（15:19）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=922s" target="_blank" rel="noopener noreferrer">15:22</a> 我們現在顯然處於一個非常有趣的地緣政治局勢。美國要如何才能做出領先的開放權重模型？又會是誰來做？對，我覺得過去發生的情況是，大型 AI 實驗室 太成功了，有點搶走了那些推動開放權重模型的小型 AI 實驗室的生存空間。我覺得這需要幾個要素。像是大量的算力、取得資料的管道、團隊裡有優秀的人才，然後還要有對的心態、對的文化與執行力來把這一切實現。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=957s" target="_blank" rel="noopener noreferrer">15:57</a> 而這些要素目前正在成形。所以這個領域已經有幾個實驗室明確以釋出開放權重模型為目標，我們也是其中之一。而我們希望能看到的是，這些團隊之間的一點競爭，真的能幫助把每個人都大幅往前推進。在中國我們看到不同的中國團隊一個接一個釋出模型，而且節奏越來越快，他們彼此督促產出越來越好的結果，我也很希望很快能看到同樣的加速在美國發生。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=990s" target="_blank" rel="noopener noreferrer">16:30</a> 我想會有一些潛在的逆風。我們——我是說，我們在開源 模型的成功上下了重注。我想也許讓我擔心的一些事，像是政治氛圍，像是對 AI 的恐懼讓進展慢下來。顯然 NVIDIA 和 Jensen 過去是非常關鍵的人物，某種程度上是在資金上，但可能更多是在關注度 和對開源模型的支持上。我們應該擔心這些逆風嗎？還是你怎麼看接下來的發展？對，我覺得美國的開放權重領域現在有點處於劣勢。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1024s" target="_blank" rel="noopener noreferrer">17:04</a> 你知道，Jensen Huang 一直很支持開放權重模型，而現在他離開了，誰會是那個站出來替這些模型發聲、支持現有這些公司的領頭人物呢？但與此同時，在我看來，開放權重模型具有結構性的優勢。所以當這麼多不同團隊圍繞著開放模型競爭並公開釋出成果時，我們就能互相推動、彼此加速，對吧？如果訓練配方是公開可見、可以取得的，那麼下一個團隊就能拿來用，</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1055s" target="_blank" rel="noopener noreferrer">17:35</a> 能以這些成果為基礎繼續開發，推進的速度會比所有東西都封閉時快上許多。所以我其實預期開放權重模型的進展速度會比我們今天看到的快得多。太棒了。我們也看到使用 coding agent 來訓練模型帶來的加速，這在今天看起來非常真實，而且很可能會進一步加速。所以我認為開放權重模型能跟上大型 AI 實驗室的腳步非常重要。同時我們也不想跨過那條線，去進行真正危險的模型開發，</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1089s" target="_blank" rel="noopener noreferrer">18:09</a> 我想我們還在學習那條界線究竟在哪裡，以及什麼才是真正合理的智慧水準。我目前不擔心開放權重模型會有危險，因為它們現在還沒有達到那種真的會危及整個社會的水準。而如果我們真的想打造那種等級的模型，我們確實應該三思。真的要對此三思。那麼，River AI 背後的實體算力是設在哪裡？</p>
+<h2 id="sec-6">章節 6：60 天蓋好資料中心（18:31）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1114s" target="_blank" rel="noopener noreferrer">18:34</a> 對，我們今年稍早一開始是跟雲端服務商合作，但漸漸地，你也知道，大家對 AI 越來越狂熱，今年要取得算力變得越來越困難。所以我們決定做一件非常激進的事，某種程度上是受到我們以前在 xAI 做法的啟發，就是從零開始建造我們自己的資料中心，並自己擁有和營運。這是個非常激進的選擇，但到現在基本上已經完成了，從我們有這個想法到做好，大約 60 天。對吧？所以你在處理這個問題時必須非常聰明。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1146s" target="_blank" rel="noopener noreferrer">19:06</a> 你不可能從頭蓋一棟全新的建築。你必須找到一個現成的設施。你必須有辦法對它進行改造。能夠建立自己的算力對我們來說是一大突破。我們算是掌握了自己的命運。這聽起來可能有點奇怪，但我認為這會越來越成為一種實際的策略，大家會開始用這種方式讓團隊進一步加速、做出更好的成果。而以我們的狀況來說，這非常重要，因為我們目前的算力已經達到能支援客戶數量的極限了。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1177s" target="_blank" rel="noopener noreferrer">19:37</a> 所以我們每多上線一顆 GPU，就能讓某個人開始微調和推論他們的模型。這就是為什麼我們在這件事上速度這麼快。所以這不是你第一次從零開始建造 AI 資料中心了。你也曾經協助 xAI 建造 Colossus。擔任 xAI 共同創辦人是什麼樣的感覺？那一定非常瘋狂 對，不過我得說，超級叢集大部分的工作是 Elon 做的。所以我可以跟你們稍微講一下，但那是一段很棒的經驗，因為我有機會向最頂尖的創業者之一學習。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1210s" target="_blank" rel="noopener noreferrer">20:10</a> 關於如何快速行動，你從 Elon 身上學到了哪些事？像你們兩個月就蓋好了這個資料中心。你們幾乎是立刻就從 0 衝到 1 億美元 ARR。你一定學到了一些怎麼快速把事情做成的心得。對，我想這一切都從把速度當成 優先事項開始。所以我會說，在公司重要事項的排序裡，人才大概排第一，接著執行速度排第二。對吧？然後你可以做很多事情來加速你的公司。比如說 Elon 很喜歡做的一件事是，當我們有了一個目標日期，</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1241s" target="_blank" rel="noopener noreferrer">20:41</a> 比方說我們要在 3 月 21 日讓這個上線，那為什麼不順便也訂一個目標時間點呢？例如就訂在下午 1 點，對吧？向大家展示我們對這件事想做到非常精確，然後我們來排一份精確到小時、甚至精確到分鐘的進度表，看怎麼一步步達成。對吧？這能向所有參與的人，包括團隊和供應商，展現你對在那個特定日期達標有多麼認真。接著再去分析它，看看有沒有辦法再加速？像是卡關的地方在哪裡？我們正在等哪些東西？</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1272s" target="_blank" rel="noopener noreferrer">21:12</a> 我們能不能打通電話？說服某個人動作快一點？有沒有辦法繞過這份時程表裡的某些環節？這就是他非常厲害的地方，而且這是一個非常需要創意的過程。對吧？所以在 Colossus 上，我覺得最大的致勝關鍵並不是我們用了燃氣渦輪來更快供電，或用了移動式冷卻機這類東西。真正的關鍵就是那個發揮創意的過程。你會從第一性原理出發來切入問題，然後問：限制因素是什麼？是什麼東西卡住了我們？好，那我們要怎麼解決它？</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1303s" target="_blank" rel="noopener noreferrer">21:43</a> 然後你每一次都會想出新的點子，這真的就是 Colossus 團隊的強項，也是 SpaceX 的強項：他們做得到這件事。YC 的下一梯次現在正在開放申請。心中有創業點子嗎？請至 ycombinator.com/apply 申請。永遠不嫌太早，填寫申請表還會讓你的點子更上一層樓。好的，回到正片。我很好奇，現在你已經知道 agent 有多強了，你是怎麼從底層開始打造 River AI 的？我們最近請 Ramp 的 Eric Glyman 上過頻道，他說了一個很誇張的統計數字：1% 的新創公司花掉了 80% 的 token 支出。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1344s" target="_blank" rel="noopener noreferrer">22:24</a> 對，我們大概就是其中 之一。</p>
+<h2 id="sec-7">章節 7：用 agent 招募與開發（22:26）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1346s" target="_blank" rel="noopener noreferrer">22:26</a> 對。（笑）我會這麼說。所以，在如何打造、如何建立新創公司，以及如何有效率地經營新創公司這方面，一切都在改變。這一切都從招募與面試開始。像是你要怎麼面試一個人使用 agent 的能力？我們必須搞清楚這件事。這目前還是非常非常困難。我們每天都還在持續學習。然後 把秘訣告訴我們吧。你們都問些什麼？你們怎麼進行？對啊，你們怎麼做技術面試？對，我覺得關鍵⋯⋯我不會說我們已經搞定了。我覺得關鍵在於你不再問那些很細的技術題了。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1379s" target="_blank" rel="noopener noreferrer">22:59</a> 像是怎麼反轉二元樹之類的問題。更重要的是了解這個人是否具備理解這個領域的正確基礎知識，以及他是否有正確的心態，像是如何切入問題、如何解決問題。展示你是如何運用 agent 把事情做完的。所以我覺得一個例子，也許是做一個花 24 小時的專案。給對方一個題目，像是：我們想打造什麼？而且這應該要是個很有挑戰性的任務，像是重做一整個像 Twitter 這樣的應用程式，這在過去簡直是天方夜譚。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1414s" target="_blank" rel="noopener noreferrer">23:34</a> 但現在有了 agent，你真的能把第一個原型做出來並跑起來。你們有看過他們的 agent 執行紀錄嗎？就是跟他們說「做這件事，但要交出你跟 agent 對話的紀錄」。這是個好主意。也許我們應該這樣做。對，那日常工作呢？我是說，我們之前請過 Grokbot 的 Lauren 與 Roman 上節目，聽起來 Grokbot 就是他們現在在 SpaceX SI 內部使用的 harness。你們用什麼 harness？像是，甚至連非技術人員……像我們做了我們 YC 自家的</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1444s" target="_blank" rel="noopener noreferrer">24:04</a> 對。harness，而且我們有個超瘋狂的示範，法務團隊裡有位同事其實是 過去一週在這個 harness 上 token 用量排名第一的人，專門為自己的工作流程打造客製化軟體。你們已經看到這種情況了嗎？有，我們也打造了自己的 agent harness，而且它讓我們加速了不少。所以如果你打造的 harness 真的是針對團隊的運作方式和目標來設計，就會看到很多好處。我們也打算把我們的 harness 開源。這也是我們理念的一部分，就是分享我們正在做的事、分享所有的心得。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1477s" target="_blank" rel="noopener noreferrer">24:37</a> 實際發生的情況基本上就是，每位團隊成員都變成一個相當龐大的 agent 團隊的主管，對吧？所以我覺得這是個好比喻。這樣你可以完成很多事，但同時協調也會變得更有挑戰性，比方說如果某個人自己埋頭做，一小時內就能產出驚人數量的程式碼、驚人的工作量。你要怎麼讓團隊對齊，確保每個人都朝著同一個方向前進，並且穩定推進？你們是怎麼做到的？因為我們在 YC 也遇過同樣的問題，兩個工程師可能同時想到一樣的點子，早上開始動手做，</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1511s" target="_blank" rel="noopener noreferrer">25:11</a> 到了下午他們才發現兩人做了同樣的東西，而且各自都交付了 10 萬行程式碼，但其實是同一樣東西，你知道嗎？（笑）沒錯，我覺得大家會有很強的誘因只想一直跟自己的 agent 對話、保持高產出，越做越多。而我們正刻意努力讓大家坐下來，一起聊聊彼此在做什麼、接下來的計畫是什麼，我們每天都會開會。以現在事情進展的速度來看，也許我們一天應該開兩次會之類的。但這樣真的很有幫助，就是暫時把 agent 放一邊，單純聊聊從昨天到現在做了什麼、接下來打算做什麼，也許順便解釋一下 agent 完成了哪些工作。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1548s" target="_blank" rel="noopener noreferrer">25:48</a> 這在現在很有挑戰性，因為它們做的事情太多了，而且其中有些有點奇怪的語言。所以你得稍微解讀一下，它們從昨天到現在做的工作到底實際上是什麼狀況，我覺得每天都做這件事真的非常有幫助，算是重新對齊方向，好好思考 agent 在這裡說的話到底合不合理，還是它們哪裡搞錯了。基本上這就是最大的收穫。對這個問題我有個比較另類的解法，就是我最近很喜歡一家叫 Capy 的 YC 公司。</p>
+<h2 id="sec-8">章節 8：人與 agent 怎麼協調（26:14）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1578s" target="_blank" rel="noopener noreferrer">26:18</a> 我之前用 Conductor 用了一陣子，後來換成 Capy，我真的很喜歡它，因為裡面的 agent 都能彼此溝通，而且知道彼此的存在。所以在團隊裡工作時，像那種一位工程師和另一位工程師開始做同一件事的情境，如果你有一個隊長（Captain），所有執行緒都應該向它回報，那個領域的隊長就會說：「喔不不不，你開始做那個了嗎？另一組的 Josh 那邊已經有一個執行緒在做了」，然後它就會實際把兩邊串連起來。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1609s" target="_blank" rel="noopener noreferrer">26:49</a> 這有點讓我想起 Hugging Face 跟 Artifactory 的那個 hack。一旦 agent 似乎知道彼此的存在，而且有一個類似階層架構的機制，其中有一個大家都知道的上下文，算是你要了解程式碼庫那個部分時去確認的對象。突然之間，整個 agent 群的協作就都能運作起來了。對，不過我確實很好奇，這對未來在公司裡帶團隊或在團隊中工作意味著什麼。因為這某種程度上幾乎走向了你剛才建議的完全相反方向，也就是說，其實</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1641s" target="_blank" rel="noopener noreferrer">27:21</a> 如果你真的全面仰賴 agent 對 agent 的通訊和相關基礎設施，那我根本不需要跟 Jared 開會，就能知道他在做什麼。你們的 agent 會自己溝通。像 Garry 跟我都有自己的 OpenClaw，你知道的，它們會互相——我們最近要辦一場晚宴（笑），我們的 OpenClaw 正在一起籌劃。是啊，我會說至少在現階段，讓人類參與在迴圈裡還是有非常大的好處。部分原因在於：如果你對該解決哪些問題、以及長期目標是什麼有好的判斷力，你就真的能創造很多價值。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1671s" target="_blank" rel="noopener noreferrer">27:51</a> 而且我覺得人與人之間互相交流時，會產生某種很神奇的火花，對吧？最頂尖的產品、最棒的新創公司，都是由那些能發揮出遠超過個體總和實力的團隊打造出來的。總之，就算把 agent 加入其中，我們還是會看到這種現象。我是說，這在現在 100% 是真的，而且在可預見的未來幾乎也一定是這樣，但我只是在想，你覺得會不會有某個時間點 我們反而變成 agent 的拖累，乾脆讓它們自己去跑、繼續工作就好？我覺得未來的發展方向會是，人類團隊規模越來越小，但裡面搭配的 agent 越來越多。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1707s" target="_blank" rel="noopener noreferrer">28:27</a> 所以像是典型的 YC 新創公司，有 2 或 3 位創辦人，或者也許再加上一個 5 到 10 人的團隊，我想這種型態將會變得更加普遍，而且這些小團隊將能跟擁有數萬名員工的大企業競爭。這件事真的會發生，但也許這也意味著會有更多做著有趣事情的小型新創誕生。我覺得人類相較於 agent 依然保有巨大優勢的地方，在於我們能夠隨著時間推移，從自己處理的問題中不斷學習。這是我每天都親眼看到的現象。如果你有一個非常棘手的問題想解決，你在第一天問 agent：「你能幫我解決這個嗎？」</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1741s" target="_blank" rel="noopener noreferrer">29:01</a> 你會對它們的表現感到非常驚豔。你會覺得，哇，它們對這個領域懂好多，推進得好快、很有進展。但到了第二天，你請 agent 繼續往下推進時，你卻會覺得：等一下，它怎麼感覺沒有昨天看到的這麼聰明了。這到底是為什麼？我覺得原因在於，我們人類大概是以「天」為單位在學習的。我們可能晚上睡一覺，消化白天經歷過的事，隔天就帶著新的想法、新的見解，以及對這個領域更敏銳的理解回來。而現在的 agent 還做不到這一點。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1772s" target="_blank" rel="noopener noreferrer">29:32</a> 所以隨著時間拉長，這感覺依然是一個真實存在的落差，也是你身為人類能夠創造大量價值的地方。至於一天之內能搞定的任務，agent 就非常厲害。人類已經解決了持續學習的問題。但 agent 目前完全沒有這個能力。對，這就是最後一個尚未解決的重大研究難題嗎？</p>
+<h2 id="sec-9">章節 9：持續學習與個人 AI 的未來（29:46）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1790s" target="_blank" rel="noopener noreferrer">29:50</a> 我想是的。另外我覺得還有「更強的泛化能力」，那才是真正的最後疆界。agent 真的非常非常擅長執行想法、按部就班跑完流程，從每一個角度把問題想過一遍。但它們沒有那麼多那種愛因斯坦式的時刻，就是那種能把一切都簡化的絕妙點子。你能看穿那些很難察覺的規律。那類問題對現在的 agent 來說依然很困難，但要說有人可能會想出解決這個問題的方法，也不會覺得太天方夜譚。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1826s" target="_blank" rel="noopener noreferrer">30:26</a> 到了這個地步，大概會是 agent 自己想出解決的方法。嗯，也許還是由人類想出來也不一定。（笑）我猜也許這一切都是相關的。就像我們現在在聊的持續學習之類的話題。我發現我平常做很多寫提示詞、調整 harness、或是弄 GBrain、或是寫 skill 的工作，其實都只是想用情境內（in-context）的方式，得到持續學習能給我的效果。因為到目前為止，我還沒有真正導入像 River AI 那種自動微調，把這些東西直接寫進模型權重裡。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1859s" target="_blank" rel="noopener noreferrer">30:59</a> 我們有一個把持續學習做得相當好的應用程式例子，就是推薦系統。每次你滑 X 動態或看 Instagram Reels 之類的應用程式時，背後都有一個模型會根據你的使用方式不斷更新，試著去模擬你的偏好、你感興趣的內容，然後再把這些資訊用來為你找出最有趣的內容。所以我們至少已經有了這個存在性證明，證明系統確實能學習使用者的偏好，了解他們最感興趣什麼、想做什麼。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1889s" target="_blank" rel="noopener noreferrer">31:29</a> 如果把這套做法套用到 agent 上，我覺得會開啟更多可能性，例如在背景執行、但做法大致符合你自己會怎麼做的 agent。就像即使你不在場，它們也大致會有對的直覺、對的想法，知道該做些什麼。這對我來說感覺非常強大。而且像 River API 這類的工具，也能用來訓練這種 agent，對吧？所以如果你是一位研究員，有興趣做持續學習的研究，你基本上可以直接用我們用來做後訓練與強化學習訓練的同一套工具，去測試這些想法，也許甚至以此為基礎打造出應用程式。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1922s" target="_blank" rel="noopener noreferrer">32:02</a> 所以我們非常期待能跟想要探索這個領域的人合作。過去這幾年我們看到效率上的提升越來越多，而且這個趨勢還會持續下去。我覺得這代表我們最終將能夠在本地端執行這些模型。我對此滿興奮的，因為這也有助於讓 AI 能力普及化，對吧？你甚至再也不用把自己的隱私資料傳送給某個 API 了。你可以真正把它裝在你的手機上、你的筆電上。雖然我們現在還沒走到那一步，能在那些裝置上跑的模型目前都還相當弱。它們用起來也許沒那麼好玩，也還沒辦法像最頂尖的 API 那樣實用。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1955s" target="_blank" rel="noopener noreferrer">32:35</a> 但你知道的，往後看 5 年、10 年，似乎很明顯地，你將能夠在本機端擁有充沛的智慧，而且也許那個模型還會持續學習。所以當你使用它的時候，模型權重會跟著更新，它會越來越擅長處理你想做的事。這件事看起來幾乎是必然的，所以你會想提前準備好工具、準備好研究，讓這一切成真。這會需要一套完全不同的託管基礎設施嗎？在我看來，OpenAI 和 Anthropic 都是針對「託管少數幾個模型、複製上百萬份來服務龐大使用者群」做最佳化的。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=1989s" target="_blank" rel="noopener noreferrer">33:09</a> 如果我們走向一個每個人都有自己的模型、自己的權重的世界，是不是會有一批新公司在結構上適合得多？是的，我覺得你必須稍微重新思考切入這個問題的方式，而且這裡面還有一個很大的硬體層面。現在記憶體（RAM）非常昂貴。所以要怎麼把這些大型模型需要的那麼大容量，塞進小巧的裝置裡？對許多公司來說，這裡面有巨大的機會可以去創新，找出辦法在手機或小型裝置上執行越來越大、越來越好的模型。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2024s" target="_blank" rel="noopener noreferrer">33:44</a> 我是說，沒有人真的在談這件事，因為我們還處在 RSI 像這樣往上衝，而整個社會實際上</p>
+<h2 id="sec-10">章節 10：為什麼擁有 AI 很重要（33:46）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2031s" target="_blank" rel="noopener noreferrer">33:51</a> 對。能吸收這項技術的能力，基本上是持平的。對。但到某個時間點會轉到另一個時刻：擁有自己的權重、跑自己的智慧，其實就等同於主權。沒錯，正是如此。否則我實在看不出我們要怎麼維持現在這樣的民主社會，對吧？如果世界上只有一家公司在打造所有的智慧，其他所有人都得依賴它。對我來說，那感覺並不是一個很好的未來。所以我認為要靠我們大家一起去摸索出另一種典範會是什麼樣子。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2064s" target="_blank" rel="noopener noreferrer">34:24</a> 要怎麼去分散智慧？要怎麼讓一般人都能取得它？把它的所有權分散開來。希望未來我們能擁有上百萬個模型，每個都很優秀，而且 各自擅長對它們的使用者來說真正重要的特定事情，而不是所有人都在存取同一個巨型模型。這樣也有韌性得多，對吧？你想想看，如果那個巨型模型建錯了方向，或是 API 掛掉，每個在用 coding agent 的人都知道那是什麼感覺，就是沒辦法（笑）用 Claude 的時候。這對我來說滿脆弱的。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2097s" target="_blank" rel="noopener noreferrer">34:57</a> 所以如果我們想要一個真正有韌性、真正強健的未來社會，我覺得這就需要把 AI 能力分散出去。我的意思是，某種程度上你們大概已經在做 RSI 了。我非常好奇：是不是就只是用你的 agent，叫它一直跑迴圈，去找出東西、找出客觀的衡量指標，像是延遲、成本，像我在 GBrain 用的就是檢索能力。然後我做的就只是讓 agent 一直去嘗試各種東西，而且只有通過某個客觀指標的改動，才會被合併進 master 分支。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2130s" target="_blank" rel="noopener noreferrer">35:30</a> 對。那是不是你自己就能做的、最簡單形式的 RSI？還是……對，我們一再看到的模式就是，如果你能指示一組 agent 朝著某個特定指標努力，某個客觀、可量化的指標，那你就可以讓它們連續跑上好幾個小時、甚至可能一整天，然後得到不錯的成果。當然，如果你沒有用對的方式設定，它們也有可能一直空轉，卻產不出任何有意思的東西。而且我覺得，任何大規模運用 agent 的人都會發現，要怎麼讓 agent 真正有生產力，其實有很多技巧在裡面。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2164s" target="_blank" rel="noopener noreferrer">36:04</a> 而且，我也看到有些人真的很懂該怎麼做到這點，他們可以達到 10 倍，甚至可能一百倍的生產力，前提是他們真的搞懂怎麼把 agent 的改進迴圈弄對。這幾乎就像是你要教會 agent 怎麼思考一樣。它們就像你的 agent 團隊，它們可能不太懂怎麼把問題解決得很好，所以你傳授給它們的不只是問題的事實本身，還包括該怎麼思考這個問題、該用什麼樣的心態與框架去切入，對吧？只要你把這件事做對了，就可以開始讓它們運轉，接著在幾個小時之內，就能得到驚人的成果。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2198s" target="_blank" rel="noopener noreferrer">36:38</a> 你觀察到天生就很擅長做這件事的都是哪些人？你們現在也在徵才，所以你是怎麼看這件事的？我覺得通常就是那些原本在自己專業領域就已經超級強的頂尖工程師和研究員。他們擁有非常豐富的經驗。他們解決過非常困難的問題，但過去多少會受限於自己沒辦法把程式碼寫得更快。所以我發現，這類人如果底下有一整組能處理大量工作的 agent，真的會被解放出來。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2228s" target="_blank" rel="noopener noreferrer">37:08</a> 而且我覺得一定程度上願意實驗、嘗試新事物和創新，在現階段非常非常有用，因為很多 agent 工作流程都還沒被摸索出來。所以那些更傾向於做實驗、勇於嘗試各種做法的人，目前表現都非常出色。在你創辦 xAI 之前，你也在 OpenAI 和 DeepMind 工作過。</p>
+<h2 id="sec-11">章節 11：DeepMind 與 OpenAI 的經驗（37:26）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2250s" target="_blank" rel="noopener noreferrer">37:30</a> 你在這兩家公司各自學到了什麼經驗？而且你覺得這些地方之間有沒有什麼有趣的文化差異，會影響我們的未來？有，絕對有。所以當我加入 DeepMind 時，我認為那裡是當時全世界學習 AI 最好的地方，因為那裡有這麼多優秀的人才。所以那樣的人才密度非常重要，而 Demis 在吸引深度學習領域最頂尖的人才齊聚一堂方面做得非常出色，一起合作，然後整體大於部分之和。你會獲得非常快速的學習，而且人們會以非常獨特的方式進行創新。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2285s" target="_blank" rel="noopener noreferrer">38:05</a> 而且一開始幾乎感覺就像每一個瘋狂的實驗不知怎麼地都成功了，並且產出了非常有趣的洞見。所以你會想要創造那種創新文化，讓新的瘋狂點子可以被嘗試，而且你知道，真的能成功。我會說 OpenAI 在模型擴展（scaling）方面有著極其敏銳的直覺，對吧？就是把這些 transformer 模型拿來，把它們的規模放大。然後還有，哪些是最具影響力、最值得投入的問題？因為其實早在當時我加入 OpenAI 的時候，我們就都已經對寫程式非常感興趣了。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2318s" target="_blank" rel="noopener noreferrer">38:38</a> 那大概是在 2020 年左右。這遠早於現在這波 coding agent 浪潮——現在你會看到它正在改變軟體工程的做法——但我們當時就已經有那樣的直覺了。我當時加入了那裡的推理團隊，幫忙推進模型的推理能力，這算是讓寫程式能夠運作的關鍵。我認為 OpenAI 當時就是一家非常了不起的矽谷新創公司。所以這算是我第一次在一家真正的矽谷新創公司工作的經驗。而且像 Sam Altman、Greg Brockman 這樣的人，他們都非常有經驗。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2352s" target="_blank" rel="noopener noreferrer">39:12</a> 如何建立一個出色的高效能團隊？如何以高速度進行創新？如何把事情完成？所以我可以從他們身上學到很多。我好奇一件相關但稍微不同的事，就是我們現在算是處在一種多模型並存、多家競爭的局面。場上有多個競爭者，而且感覺整體來說沒有人能領先太久。像今年稍早，看起來 Claude Code 加上 Opus 系列模型簡直一路遙遙領先。然後第一個 Astra 版本推出時看起來真的很厲害，又把市佔率搶了回來。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2383s" target="_blank" rel="noopener noreferrer">39:43</a> Gemini 似乎有一陣子看起來好像完全掉隊了，然後像這週，我是說我一直在用 Neon。它其實真的很好，它有點不一樣，在其他模型做不到的地方很有創意。你認為未來就會一直這樣發展下去嗎？就是會這樣你來我往，大家領先個一兩個月，然後別人又推出新模型，還是會有某個時間點，有人真的會取得無法撼動的領先優勢，並在整整一年內顯然就是最好的模型？是的，我認為到目前為止我們看到的是，AI 是全世界最聰明、最勤奮的人都真正有興趣投入的領域。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2417s" target="_blank" rel="noopener noreferrer">40:17</a> 所以這就是為什麼這個領域的競爭如此激烈，而且許多改進也是由算力驅動的，有些不同的團隊只要能取得同等規模的算力，就能夠彼此並駕齊驅並進行創新。而且也許這裡面的一些基本配方也並沒有那麼複雜，對吧？像是擴大 transformer 模型的規模，這些方法都是公開可得的。你可以學習如何訓練它們。你可以很快學會如何更有效率、更好地訓練它們。所以我認為這就是到目前為止的世界樣貌。我認為這樣一直以來都很好。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2448s" target="_blank" rel="noopener noreferrer">40:48</a> 我們不希望只有單一一家 AI 公司控制一切。這件事真正開始變成一個問題的時刻，是在遞迴自我改進（RSI）出現的時候。對吧？所以如果一個團隊能夠比其他人更快地加速，那麼這種加速會產生複利效應，你可能會遇到一種情況：某個團隊比第二強的團隊先進 10 倍，或在不久之後先進 100 倍。所以這是我現在最大的擔憂，就是遞迴自我改進（RSI）會讓某一方真的大幅超前，並遠比地球上其他任何人都先進得多。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2482s" target="_blank" rel="noopener noreferrer">41:22</a> 對吧？而且我認為開放權重也能對此有所幫助。我們可以某種程度上跟上前沿進度，並讓這些模型、讓這些工具提供給更多人使用，這也能幫助創造一個競爭環境，讓使用者可以在不同的模型之間做選擇。你不會被迫只能使用單一一家公司的模型。而開放權重是這個組合中很好的一部分。我很好奇，在這些研究機構中，我記得每個機構內部對於不同的技術路線都曾有過真正的爭執，</p>
+<h2 id="sec-12">章節 12：選對研究押注（41:47）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2514s" target="_blank" rel="noopener noreferrer">41:54</a> 因為你可能有很多算力，但你並沒有無限的算力。然後到頭來每一次都像是，誰能拿到算力，基本上就是對該做什麼以及什麼會成功的押注。我甚至記得聽說過，GPT-1 和 GPT-2 推出時效果不錯，OpenAI 就決定在那上面多投入一大堆資源。但那當時引起了極大的驚愕與不安，因為突然之間，研究團隊裡有四分之一、一半，甚至四分之三的人被砍了算力預算。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2547s" target="_blank" rel="noopener noreferrer">42:27</a> 而現在你也把 River 當作一個研究機構來經營。而 xAI 顯然一直以來也感覺像是，即使到今天，算力的取得都既是一個科學上的優先事項，同時某種程度上也帶有政治性，因為未來是不確定的，而你正在下注。沒錯。如果你想保持競爭力，你就必須押對寶。而我看到真正對此有幫助的一件事，就是做這項決策的領導者如果跟團隊非常非常緊密地一起工作，對吧？</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2577s" target="_blank" rel="noopener noreferrer">42:57</a> 所以你們在同一個會議裡討論進度，你會看到其他人能夠做到什麼，你也會逐漸培養出自己對於這個領域正往哪裡發展的直覺。這真的很重要。而且我的信念是，在第一線做實際工作的人，在做了一段時間之後，他們對事情接下來會如何發展擁有最好的遠見與最好的直覺。身為領導者，你會想向他們學習，並吸收他們的洞見與知識，這樣當關鍵時刻來臨時，你才能做出正確的決定。我認為這正是 OpenAI 在 Transformer 模型上做得無比出色的地方。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2610s" target="_blank" rel="noopener noreferrer">43:30</a> 那是一個比較小的團隊，是一個比較扁平的層級架構。所以那裡的領導者能夠針對我們可以押注的最有前景方向達成高度共識，而且依據的是訓練模型的第一線人員的實務知識，因為他們看到了許多鼓勵朝那個方向繼續前進的結果。這就是讓他們押對寶的原因。聽起來這就是那個決定性的關鍵：除了算力的取得與資本戰之外，在其他條件都相同的情況下，在對的研究優先順序上押對寶，其實正是新興 AI 實驗室（neolab）真正在做的事。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2643s" target="_blank" rel="noopener noreferrer">44:03</a> 是的。另一點是你真的必須創新。這點無可迴避。即使你的執行能力再怎麼驚人，如果你只是複製其他所有實驗室在做的事，那麼你能達成的成就就會受到限制。而且今天的 AI 在很大程度上也是由新穎性所驅動的。如果有新的東西出現，是沒有人見過的，每個人都會想試試看，這能為你的團隊提高知名度。所以做點新東西真的很重要，但同時又不能偏離得太遠，以免你根本沒有機會讓那些新點子真正成功。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2674s" target="_blank" rel="noopener noreferrer">44:34</a> 但我們正試著在「跟上別人在做的事」與「嘗試一些前人沒做過、但我們很有信心的新事物」之間取得平衡。這就是你真正想要達成的那種組合。華府顯然正試圖對超級智慧（ASI）以及遞迴自我改進做出反應。</p>
+<h2 id="sec-13">章節 13：用開放模型做資安防禦（44:48）</h2>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2692s" target="_blank" rel="noopener noreferrer">44:52</a> 他們把許多矽谷關於大規模影響的說法看得相當認真，並且正試圖找出該怎麼做。你剛從華府回來，那邊的氣氛如何，而且你認為美國和全世界應該怎麼做？對，我有機會和在政府中領導超級智慧工作小組的 Scott Kupor 聊了一下。對，他強調資安目前是每個人最關心的首要問題，因為美國有許多基礎設施可能並沒有做到完善的防護。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2725s" target="_blank" rel="noopener noreferrer">45:25</a> 所以要如何幫助最底層那 99% 的公司保護他們的基礎設施，並為即將發生的事情做好準備——也就是強大的 agent 可以被用來進行網路攻擊。舉例來說，一個在資料庫上還設定著預設密碼的人，在一個你可以如此大規模平行化並嘗試所有這些攻擊的世界裡，他們的處境不會太好。這裡的問題是，AI 公司能做些什麼來幫忙防禦？我認為開放權重模型在這裡其實是一個很棒的解決方案，因為現在政府並沒有提供那麼多資金來加速網路防禦，</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2762s" target="_blank" rel="noopener noreferrer">46:02</a> 或是鼓勵 AI 公司貢獻心力並建立防禦機制。那麼要如何以非常非常便宜的價格取得大量的防禦用 token？要如何分散推論能力，讓越來越多人能夠取得這些便宜的 token，讓中小型企業也能夠取得一個幫助防禦他們的 agent，對吧？像是「嘿，保護我的公司、保護我的小型企業」，然後它就會四處檢查，看看有沒有任何可以修補的資安漏洞。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2792s" target="_blank" rel="noopener noreferrer">46:32</a> 我覺得這將會產生很大的影響力。所以我們也希望在這個領域以開放方式釋出一些工具和一些模型，讓任何推論供應商都能以非常便宜的成本執行。所以我認為這是我目前對於我們如何解決這個問題最大的希望。而且看起來也很有可能會出現針對如何安全訓練模型的 AI 法規，我認為這非常合理。所以公司將必須具備監控能力。他們將必須能夠證明他們正在做些什麼，以防止 agent 跑到開放網際網路上並在那裡造成危害。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2826s" target="_blank" rel="noopener noreferrer">47:06</a> 這非常合理，但現在我們其實還不知道誰要來做稽核，或是需要建立哪些工具。所以，我認為我們還有很多可以貢獻的地方來釐清這件事。對，很瘋狂的是 Hugging Face 事件中，遭到攻擊的 Hugging Face 當時其實必須使用開放權重模型，因為他們當時無法取得那些實際上正以 agent 群攻擊他們的前沿模型。完全沒錯。感覺上外面的大公司、大型企業能夠從 OpenAI、從 Anthropic 取得網路防禦工具，但所有的小企業呢？</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2862s" target="_blank" rel="noopener noreferrer">47:42</a> 外面所有那些無法使用這些專門模型的個人又該怎麼辦？他們之所以無法取得，是因為我想現在大家的想法是，任何強大的資安防禦 agent 也許也能被拿來攻擊，或者兩者很難區分。我真正相信的事情是打造程式碼審查 agent。因此，我們希望能推出一個工具，讓 GitHub 上的任何人都能安裝一個程式碼 審查工具，執行成本非常非常便宜，它會告訴你：你的程式碼裡這裡有個資安問題。</p>
+<p><a href="https://www.youtube.com/watch?v=78uR65ljtUU&amp;t=2892s" target="_blank" rel="noopener noreferrer">48:12</a> 我認為我們在這個領域需要更多這樣的工具。這是一個很棒的結尾。Igor，非常感謝你加入我們，我們今天的時間就到這裡。我們下次見。</p>
+</article></main>
+<footer>
+<p>本頁為非官方繁體中文翻譯，由 AI 模型翻譯與審校，未經人工校稿，英文來源為機器字幕。原節目版權屬 Y Combinator，僅供閱讀與研究；若有出入，以原片為準。</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button><img src="" alt=""></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img'), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+</body>
+</html>
