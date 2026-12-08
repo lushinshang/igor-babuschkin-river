@@ -27,7 +27,7 @@ sources:
 
 - **微調又划算了**：Igor 認為，只要有高品質資料，窄領域的微調模型常能勝過最好的專有模型，而且便宜得多（[06:09](https://www.youtube.com/watch?v=78uR65ljtUU&t=369s)）。Jared 說 2025 年 YC 還勸公司別自己訓練，到了 2026 年感覺風向又翻了回來（[08:54](https://www.youtube.com/watch?v=78uR65ljtUU&t=534s)）。
 - **翻轉的原因**：coding agent 已經很會訓練模型，開放權重模型也好到足以應付多數任務（[09:16](https://www.youtube.com/watch?v=78uR65ljtUU&t=556s)）。
-- **擁有自己的飛輪**：token 帳單變大之後，公司想要獨立，免得大實驗室把自己的工作做得更好（[07:20](https://www.youtube.com/watch?v=78uR65ljtUU&t=440s)）。
+- **擁有自己的飛輪**：Igor 說這比 token 帳單更重要；公司想要獨立，不然 OpenAI 或 Anthropic 隨時可能接手，把你的工作做得比你還好（[07:20](https://www.youtube.com/watch?v=78uR65ljtUU&t=440s)）。
 - **人類還贏在「隔天」**：Igor 說人會在一天之間學習、睡一覺帶著新想法回來，agent 目前做不到（[29:15](https://www.youtube.com/watch?v=78uR65ljtUU&t=1755s)）。
 - **最大的擔憂是 RSI**：某個團隊靠 AI 改進 AI 越跑越快，加速會複利，可能領先別人 10 倍、100 倍；他認為開放權重模型能幫忙維持競爭（[41:02](https://www.youtube.com/watch?v=78uR65ljtUU&t=2462s)）。
 - **便宜的防禦 token**：他主張用開放權重模型讓中小企業也有資安防禦 agent，River 希望推出任何人都能在 GitHub 安裝的低成本程式碼審查工具（[46:07](https://www.youtube.com/watch?v=78uR65ljtUU&t=2767s)）。
@@ -36,7 +36,7 @@ sources:
 
 Igor Babuschkin 是 River AI 共同創辦人兼執行長。主持人 Garry Tan 開場這樣介紹他：與 Elon Musk 共同創辦 xAI，領導 Grok 1 到 Grok 4 的工程、協助打造 Colossus 超級電腦，更早在 DeepMind 參與發起 AlphaStar、AlphaCode，也待過 OpenAI 的推理團隊（[00:49](https://www.youtube.com/watch?v=78uR65ljtUU&t=49s)）。
 
-三位主持人都來自 YC：Garry Tan 是 YC 總裁兼執行長，Jared Friedman 與 Harj Taggar 是管理合夥人。River 的種子輪加 A 輪共募得 11 億美元，YC 也是投資人之一（[River AI，2026-08-11](https://river.ai/series-seed-series-a-funding)）；節目裡的示範用的就是 River 自家的平台。所以這是一場投資人訪問被投公司創辦人的對談，River 的數字多半是公司自述，River 的客戶、競爭對手與大實驗室的回應都不在片中。
+三位主持人都來自 YC：Garry Tan 是 YC 總裁兼執行長，Jared Friedman 與 Harj Taggar 是管理合夥人。River 的種子輪加 A 輪共募得 11 億美元，YC 也是投資人之一（[River AI，2026-08-11](https://river.ai/series-seed-series-a-funding)）；節目裡的示範用的就是 River 自家的平台。所以這是一場投資人訪問自家投資公司創辦人的對談。片中的數字多半是公司自述，客戶、競爭對手與大實驗室的回應都不在片中。
 
 ## 一、真公司還是假公司：一場 46 美元的微調
 
@@ -58,13 +58,13 @@ Jared 接著說明做法：先讓 Claude 用最先進的模型 Fable 5.2 生成�
 
 *表：示範畫面上的數字（04:57–05:18）。評審是 Opus 5.5 與 GPT-6.2，真假成對盲測，50% 等於擲硬幣。「比較能騙人」是兩個 AI 模型評的，不是真人；34% 對 32% 差距很小，畫面也沒有交代樣本數。*
 
-Igor 的解讀是：agent 本身就很會訓練模型（[05:38](https://www.youtube.com/watch?v=78uR65ljtUU&t=338s)）。專有模型是為了通用性訓練的，什麼程式問題都得會；但如果你有一個窄領域、每天重複做的事，又有高品質訓練資料，微調模型常常能勝過最好的專有模型，例如 OpenAI 的 Astra 6.2 或 Anthropic 的 Fable 5.2（[05:47](https://www.youtube.com/watch?v=78uR65ljtUU&t=347s)、[06:17](https://www.youtube.com/watch?v=78uR65ljtUU&t=377s)）。他說很多人聽了覺得像白吃的午餐，效果好又便宜一百倍，但這在訓練模型的人之間其實滿為人所知（[06:25](https://www.youtube.com/watch?v=78uR65ljtUU&t=385s)）。為什麼大實驗室不往這邊走？他的解釋是誘因：他們在乎的是 AGI、超級智慧，那和給大家便宜又有效的智慧，並不是完全相同的事（[06:34](https://www.youtube.com/watch?v=78uR65ljtUU&t=394s)）。
+Igor 的解讀是：agent 本身就很會訓練模型（[05:38](https://www.youtube.com/watch?v=78uR65ljtUU&t=338s)）。專有模型是為了通用性訓練的，什麼程式問題都得會；但如果你有一個窄領域、每天重複做的事，又有高品質訓練資料，微調模型常常能勝過最好的專有模型，例如 OpenAI 的 Astra 6.2 或 Anthropic 的 Fable 5.2（[05:47](https://www.youtube.com/watch?v=78uR65ljtUU&t=347s)、[06:17](https://www.youtube.com/watch?v=78uR65ljtUU&t=377s)）。他說很多人聽了覺得像白吃的午餐，效果好又便宜一百倍，但訓練模型的人其實滿多都知道（[06:25](https://www.youtube.com/watch?v=78uR65ljtUU&t=385s)）。為什麼大實驗室不往這邊走？他的解釋是誘因：他們在乎的是 AGI、超級智慧，那和給大家便宜又有效的智慧，並不是完全相同的事（[06:34](https://www.youtube.com/watch?v=78uR65ljtUU&t=394s)）。
 
 ## 二、為什麼微調又划算了
 
-Jared 回顧了一段來回：2023、2024 年，很多資金充裕的公司試過訓練自己的模型，他舉 Harvey 花了數百萬美元訓練自家法律模型為例，說「我的理解是」那些努力最後多半是浪費時間和錢；所以 YC 在 2025 年給公司的建議是別花錢自己訓練，用前沿模型就好；到了 2026 年，他覺得風向又翻了回來，最近幾梯的 YC 公司很早就開始訓練自己的模型（[08:20](https://www.youtube.com/watch?v=78uR65ljtUU&t=500s)、[08:45](https://www.youtube.com/watch?v=78uR65ljtUU&t=525s)）。
+Jared 回顧了一段來回。2023、2024 年，很多資金充裕的公司試過訓練自己的模型；他舉 Harvey 花了數百萬美元訓練自家法律模型為例，說「我的理解是」那些努力最後多半是浪費時間和錢。所以 YC 在 2025 年給公司的建議是別花錢自己訓練，用前沿模型就好。到了 2026 年，他覺得風向又翻了回來，最近幾梯的 YC 公司很早就開始訓練自己的模型（[08:20](https://www.youtube.com/watch?v=78uR65ljtUU&t=500s)、[08:45](https://www.youtube.com/watch?v=78uR65ljtUU&t=525s)）。
 
-Igor 給了兩個翻轉的理由。第一，coding agent 現在也很會訓練模型，調整訓練參數、整理資料集都能很快完成，不必聘請 50 人的團隊，一個下午就能試試能逼近你現在愛用的模型到什麼程度（[09:16](https://www.youtube.com/watch?v=78uR65ljtUU&t=556s)、[09:33](https://www.youtube.com/watch?v=78uR65ljtUU&t=573s)）。第二，拿來起步的開放權重模型越來越好，好到足以應付多數任務，再推一把就能在你在乎的領域變得很強（[09:48](https://www.youtube.com/watch?v=78uR65ljtUU&t=588s)）。
+Igor 給了兩個翻轉的理由。第一，coding agent 現在也很會訓練模型，調整訓練參數、整理資料集都能很快完成，不必聘請 50 人的團隊，一個下午就能試出來，自己訓練的模型能多接近你現在愛用的那個（[09:16](https://www.youtube.com/watch?v=78uR65ljtUU&t=556s)、[09:33](https://www.youtube.com/watch?v=78uR65ljtUU&t=573s)）。第二，拿來起步的開放權重模型越來越好，好到足以應付多數任務，再推一把就能在你在乎的領域變得很強（[09:48](https://www.youtube.com/watch?v=78uR65ljtUU&t=588s)）。
 
 ![示意圖：2023 到 2026 年「自己訓練模型」的建議怎麼翻轉，以及 Igor 說的兩個理由。](images/fig-flip-zh.svg)
 
@@ -72,13 +72,13 @@ Igor 給了兩個翻轉的理由。第一，coding agent 現在也很會訓練�
 
 但他說還有一件更重要的事：擁有自己的飛輪，也就是用的人越多、累積的資料越多、模型越好、又吸引更多人用的循環。公司想要獨立；不然 OpenAI 或 Anthropic 隨時可能接手，把你的工作做得比你好（[07:20](https://www.youtube.com/watch?v=78uR65ljtUU&t=440s)）。他認為缺的是三樣東西：資料（公司自己有）、大量算力（River 能提供），以及怎麼把模型訓練好的專業（[07:42](https://www.youtube.com/watch?v=78uR65ljtUU&t=462s)）。
 
-一位主持人把這件事拉到個人層級。他說自己的個人 agent 系統 OpenClaw 大概有 600 個 skill，每天給它回饋，跑起來一年要花約 10 萬美元；這些回饋如果能自動變成一個專用、便宜得多、把經驗寫進權重而不是塞在提示詞裡的模型，就很有意思（[10:44](https://www.youtube.com/watch?v=78uR65ljtUU&t=644s)、[11:15](https://www.youtube.com/watch?v=78uR65ljtUU&t=675s)）。Igor 同意，說只靠提示詞裡的資料（情境內學習）有它的極限；未來包在模型外面、讓它能呼叫工具和執行任務的那層程式，也就是 harness，也許會在夜裡、甚至在你使用時持續更新自己。他把這稱為持續學習，也就是模型上線後還能從新經驗更新自己，並預期一到兩年內大家會摸索出怎麼把它做好（[11:27](https://www.youtube.com/watch?v=78uR65ljtUU&t=687s)、[11:51](https://www.youtube.com/watch?v=78uR65ljtUU&t=711s)）。
+一位主持人拿自己的情況來比。他說自己的個人 agent 系統 OpenClaw 大概有 600 個 skill，每天給它回饋，跑起來一年要花約 10 萬美元；這些回饋如果能自動變成一個專用、便宜得多、把經驗寫進權重而不是塞在提示詞裡的模型，就很有意思（[10:44](https://www.youtube.com/watch?v=78uR65ljtUU&t=644s)、[11:15](https://www.youtube.com/watch?v=78uR65ljtUU&t=675s)）。Igor 同意，說只靠提示詞裡的資料（情境內學習）有它的極限。他說未來包在模型外面、讓它能呼叫工具和執行任務的那層程式，也就是 harness，也許會在夜裡、甚至在你使用時持續更新自己。這屬於持續學習、線上強化學習這個研究領域，研究的是系統上線後怎麼還能從新經驗更新自己；他說現在還不太知道怎麼做好，但預期一到兩年內大家會摸索出來（[11:27](https://www.youtube.com/watch?v=78uR65ljtUU&t=687s)、[11:51](https://www.youtube.com/watch?v=78uR65ljtUU&t=711s)）。
 
 ## 三、教人釣魚：企業版與最後一哩
 
-主持人問到 Applied Compute 最近被收購，River 和這類幫企業部署開放模型的業者有什麼不同（[13:09](https://www.youtube.com/watch?v=78uR65ljtUU&t=789s)）。
+主持人問到 Applied Compute 最近宣布被收購，River 和這類幫企業部署開放模型的業者有什麼不同（[13:09](https://www.youtube.com/watch?v=78uR65ljtUU&t=789s)）。
 
-Igor 說，企業今天常要的是手把手的全程協助，也許最好連模型都幫他們訓練好、部署好；River 的賭注不太一樣，希望靠工具與研究把更多流程自動化，讓公司內部有人負責改進模型、懂模型怎麼訓練，「給他魚吃不如教他怎麼釣魚」（[13:29](https://www.youtube.com/watch?v=78uR65ljtUU&t=809s)、[13:57](https://www.youtube.com/watch?v=78uR65ljtUU&t=837s)）。他說困難在於很多公司沒有太大信心，會想說「我們真的能訓練自己的模型嗎？」，但用 coding agent，30 分鐘到一小時就能拿到不錯的結果（[14:06](https://www.youtube.com/watch?v=78uR65ljtUU&t=846s)）。
+Igor 說，企業現在常要的是手把手的全程協助，也許最好連模型都幫他們訓練好、部署好；River 的賭注不太一樣，希望靠工具與研究把更多流程自動化，讓公司內部有人負責改進模型、懂模型怎麼訓練，「給他魚吃不如教他怎麼釣魚」（[13:29](https://www.youtube.com/watch?v=78uR65ljtUU&t=809s)、[13:57](https://www.youtube.com/watch?v=78uR65ljtUU&t=837s)）。他說困難在於很多公司沒有太大信心，會想說「我們真的能訓練自己的模型嗎？」，但用 coding agent，30 分鐘到一小時就能拿到不錯的結果（[14:06](https://www.youtube.com/watch?v=78uR65ljtUU&t=846s)）。
 
 Jared 補了一個限制：他自己完全不用學，下指令叫 agent 去微調就好；但如果這是撐起一家大公司的骨幹、效能很重要，他就得更懂底層在發生什麼（[14:38](https://www.youtube.com/watch?v=78uR65ljtUU&t=878s)）。Igor 用 80/20 形容：真實世界最費工的是最後一哩，替客戶多擠出最後那幾個百分點，或確保模型遇到某些輸入不會壞掉，花的時間多得多（[14:54](https://www.youtube.com/watch?v=78uR65ljtUU&t=894s)、[15:01](https://www.youtube.com/watch?v=78uR65ljtUU&t=901s)）。
 
@@ -86,11 +86,11 @@ Jared 補了一個限制：他自己完全不用學，下指令叫 agent 去微�
 
 ## 四、開放權重的處境，與約 60 天基本完成的資料中心
 
-Igor 說，今天最好的開放權重模型多半來自中國團隊，但他認為這會翻轉，美國會做出好得多的開放權重模型，好到很難分辨最好的開放模型與最好的專有模型（[10:11](https://www.youtube.com/watch?v=78uR65ljtUU&t=611s)、[10:20](https://www.youtube.com/watch?v=78uR65ljtUU&t=620s)）。為什麼美國落後？他的解釋是大實驗室太成功，有點搶走了推動開放權重的小實驗室的資源與關注；要做出領先的開放模型，需要大量算力、資料、頂尖人才，以及對的文化與執行力，這些正在成形，River 也是明確以釋出開放權重模型為目標的實驗室之一（[15:33](https://www.youtube.com/watch?v=78uR65ljtUU&t=933s)、[15:59](https://www.youtube.com/watch?v=78uR65ljtUU&t=959s)）。
+Igor 說，目前最好的開放權重模型多半來自中國團隊，但他認為這會翻轉，美國會做出好得多的開放權重模型，好到很難分辨最好的開放模型與最好的專有模型（[10:11](https://www.youtube.com/watch?v=78uR65ljtUU&t=611s)、[10:20](https://www.youtube.com/watch?v=78uR65ljtUU&t=620s)）。為什麼美國落後？他的解釋是大實驗室太成功，有點搶走了推動開放權重的小實驗室的資源與關注；要做出領先的開放模型，需要大量算力、資料、頂尖人才，以及對的文化與執行力，這些正在成形，River 也是明確以釋出開放權重模型為目標的實驗室之一（[15:33](https://www.youtube.com/watch?v=78uR65ljtUU&t=933s)、[15:59](https://www.youtube.com/watch?v=78uR65ljtUU&t=959s)）。
 
-他承認開放權重在美國「有點處於劣勢」：黃仁勳一直是開放權重的大力支持者，而他現在離開了，誰來替這些模型說話（[16:59](https://www.youtube.com/watch?v=78uR65ljtUU&t=1019s)、[17:04](https://www.youtube.com/watch?v=78uR65ljtUU&t=1024s)）？不過他認為開放權重有結構性優勢：如果訓練配方公開，下一個團隊就能站在前人肩膀上，比全部封閉時快得多（[17:15](https://www.youtube.com/watch?v=78uR65ljtUU&t=1035s)、[17:30](https://www.youtube.com/watch?v=78uR65ljtUU&t=1050s)）。他也劃了一條線：他現在不擔心開放權重模型危險，因為還沒到危及整個社會的程度；但真要做出那種模型，應該三思（[18:15](https://www.youtube.com/watch?v=78uR65ljtUU&t=1095s)）。
+他承認開放權重在美國「有點處於劣勢」：黃仁勳一直是開放權重的大力支持者，而他現在離開了 NVIDIA，誰來替這些模型說話（[16:59](https://www.youtube.com/watch?v=78uR65ljtUU&t=1019s)、[17:04](https://www.youtube.com/watch?v=78uR65ljtUU&t=1024s)）？不過他認為開放權重有結構性優勢，訓練配方一旦公開，下一個團隊就能站在前人肩膀上，比全部封閉時快得多（[17:15](https://www.youtube.com/watch?v=78uR65ljtUU&t=1035s)、[17:30](https://www.youtube.com/watch?v=78uR65ljtUU&t=1050s)）。他也劃了一條線，說他現在不擔心開放權重模型危險，因為還沒到危及整個社會的程度；但真要做出那種模型，應該三思（[18:15](https://www.youtube.com/watch?v=78uR65ljtUU&t=1095s)）。
 
-River 的算力從哪來？Igor 說他們今年先用雲端供應商，但算力越來越難取得，於是決定做「一件非常激進的事」，受 xAI 經驗啟發，自己從零蓋資料中心、自己營運；從起心動念到現在大約 60 天，他說基本上已經完成（[18:34](https://www.youtube.com/watch?v=78uR65ljtUU&t=1114s)、[18:45](https://www.youtube.com/watch?v=78uR65ljtUU&t=1125s)）。訣竅是不蓋新建築，找既有設施改裝（[19:06](https://www.youtube.com/watch?v=78uR65ljtUU&t=1146s)）。他說這很重要，因為 River 已經碰到現有算力能支援的客戶上限，每多一張 GPU 上線，就多一個人能開始微調與執行模型（[19:31](https://www.youtube.com/watch?v=78uR65ljtUU&t=1171s)）。
+River 的算力從哪來？Igor 說他們今年先用雲端供應商，但算力越來越難取得，於是決定做「一件非常激進的事」，受 xAI 經驗啟發，自己建一座資料中心、自己營運；從起心動念到現在大約 60 天，他說基本上已經完成（[18:34](https://www.youtube.com/watch?v=78uR65ljtUU&t=1114s)、[18:45](https://www.youtube.com/watch?v=78uR65ljtUU&t=1125s)）。訣竅是不蓋新建築，找既有設施改裝（[19:06](https://www.youtube.com/watch?v=78uR65ljtUU&t=1146s)）。他說這很重要，因為 River 已經碰到現有算力能支援的客戶上限，每多一張 GPU 上線，就多一個人能開始微調與執行模型（[19:31](https://www.youtube.com/watch?v=78uR65ljtUU&t=1171s)）。
 
 ![概念插畫：一座舊倉庫的屋頂打開，工人正把一排排發光的伺服器機櫃推進去，旁邊是原本的貨架。](images/fig-datacenter-16x9.webp)
 *插圖（AI 生成）：改裝既有設施。*
@@ -107,7 +107,7 @@ River 也做了自己的 agent harness，Igor 說它讓公司加速不少，他�
 
 Igor 的做法很老派：大家坐下來談，每天開會，也許依現在的步調該一天兩次；把 agent 擱在一邊，講昨天做了什麼、接下來打算做什麼，也解釋 agent 做了什麼，因為它們做得太多，有些還說著「奇怪的語言」，得花點力氣解讀（[25:25](https://www.youtube.com/watch?v=78uR65ljtUU&t=1525s)、[25:48](https://www.youtube.com/watch?v=78uR65ljtUU&t=1548s)）。他說每天重新對齊、檢查 agent 說的到底對不對，是最大的收穫（[26:02](https://www.youtube.com/watch?v=78uR65ljtUU&t=1562s)）。
 
-主持人提出不同的解法：他改用 YC 公司 Capy 的工具，讓 agent 彼此知道對方在做什麼，每條工作線向一個「隊長」回報，隊長發現有人重複做事就把兩邊接起來（[26:13](https://www.youtube.com/watch?v=78uR65ljtUU&t=1573s)、[26:26](https://www.youtube.com/watch?v=78uR65ljtUU&t=1586s)）。接著有主持人問，如果 agent 之間能互相溝通，他是不是根本不需要和 Jared 開會（[27:21](https://www.youtube.com/watch?v=78uR65ljtUU&t=1641s)）。Igor 的回答是，至少現在讓人參與決策仍有很大價值：判斷該解哪些問題、長期目標是什麼；而且人與人交談時會發生一些奇妙的事，最好的產品與新創都出自整體大於個人加總的團隊（[27:38](https://www.youtube.com/watch?v=78uR65ljtUU&t=1658s)、[27:51](https://www.youtube.com/watch?v=78uR65ljtUU&t=1671s)）。
+主持人提出不同的解法：他改用 YC 公司 Capy 的工具，讓 agent 彼此知道對方在做什麼，每條工作線向一個「隊長」回報，隊長發現有人重複做事就把兩邊接起來（[26:13](https://www.youtube.com/watch?v=78uR65ljtUU&t=1573s)、[26:26](https://www.youtube.com/watch?v=78uR65ljtUU&t=1586s)）。接著有主持人問，如果 agent 之間能互相溝通，他自己是不是根本不必和 Jared 開會，就知道 Jared 在做什麼（[27:21](https://www.youtube.com/watch?v=78uR65ljtUU&t=1641s)）。Igor 的回答是，至少現在讓人參與決策仍有很大價值：判斷該解哪些問題、長期目標是什麼；而且人與人交談時會發生一些奇妙的事，最好的產品與新創都出自整體大於個人加總的團隊（[27:38](https://www.youtube.com/watch?v=78uR65ljtUU&t=1658s)、[27:51](https://www.youtube.com/watch?v=78uR65ljtUU&t=1671s)）。
 
 ![示意圖：多條 agent 工作線向「隊長」回報，與人類團隊每天開會重新對齊，兩種協調方式並列。](images/fig-captain-zh.svg)
 
@@ -115,7 +115,7 @@ Igor 的做法很老派：大家坐下來談，每天開會，也許依現在的
 
 主持人追問，人類有沒有可能哪天變成拖累 agent 的那一方（[28:07](https://www.youtube.com/watch?v=78uR65ljtUU&t=1687s)）。Igor 的預測是公司會變得越來越小、但 agent 越來越多；兩三個創辦人、五到十個人的團隊會很常見，而且能和上萬名員工的公司競爭（[28:20](https://www.youtube.com/watch?v=78uR65ljtUU&t=1700s)、[28:36](https://www.youtube.com/watch?v=78uR65ljtUU&t=1716s)）。
 
-他說人類目前相對 agent 仍有很大的優勢，就是能在自己做的問題上隨時間學習（[28:46](https://www.youtube.com/watch?v=78uR65ljtUU&t=1726s)）。他每天都看到這種情形：第一天請 agent 幫忙解一個難題，你會很驚豔，它懂很多、進展很快；第二天要它繼續推進，卻覺得它沒有昨天聰明（[28:55](https://www.youtube.com/watch?v=78uR65ljtUU&t=1735s)、[29:07](https://www.youtube.com/watch?v=78uR65ljtUU&t=1747s)）。他的解釋是，人會在一天的尺度上學習，也許晚上睡一覺消化經驗，隔天帶著新的想法、新的洞察、更銳利的理解回來，agent 今天做不到（[29:15](https://www.youtube.com/watch?v=78uR65ljtUU&t=1755s)、[29:29](https://www.youtube.com/watch?v=78uR65ljtUU&t=1769s)）。
+他說人類目前相對 agent 仍有很大的優勢，就是在處理同一個問題的過程中，能隨著時間持續學習（[28:46](https://www.youtube.com/watch?v=78uR65ljtUU&t=1726s)）。他每天都看到這種情形：第一天請 agent 幫忙解一個難題，你會很驚豔，它懂很多、進展很快；第二天要它繼續推進，卻覺得它沒有昨天聰明（[28:55](https://www.youtube.com/watch?v=78uR65ljtUU&t=1735s)、[29:07](https://www.youtube.com/watch?v=78uR65ljtUU&t=1747s)）。他的解釋是，人會在一天的尺度上學習，也許晚上睡一覺消化經驗，隔天帶著新的想法、新的洞察、更銳利的理解回來，agent 目前做不到（[29:15](https://www.youtube.com/watch?v=78uR65ljtUU&t=1755s)、[29:29](https://www.youtube.com/watch?v=78uR65ljtUU&t=1769s)）。
 
 ![示意圖：第一天 agent 進展很快，第二天沒有更聰明；人類經過一晚，帶著新的理解回來。](images/fig-learning-zh.svg)
 
@@ -123,15 +123,15 @@ Igor 的做法很老派：大家坐下來談，每天開會，也許依現在的
 
 主持人說，他做 prompt、harness、GBrain（他自己在做的專案）或 skill 的工作，很多其實是想用情境內學習去模擬持續學習會帶來的東西，因為他還沒真的把 River 的自動微調接上去（[30:38](https://www.youtube.com/watch?v=78uR65ljtUU&t=1838s)、[30:50](https://www.youtube.com/watch?v=78uR65ljtUU&t=1850s)）。Igor 指出持續學習早有實例：推薦系統。你滑 X 或 Instagram Reels 時，背後的模型會依你的使用方式更新，去找你最感興趣的內容；把這套用在 agent 上，就可能出現在你不在時也能照你的直覺做事的背景 agent（[30:59](https://www.youtube.com/watch?v=78uR65ljtUU&t=1859s)、[31:29](https://www.youtube.com/watch?v=78uR65ljtUU&t=1889s)）。
 
-他也預期效率會一直改善，終有一天模型能在手機或筆電上本地執行，私人資料不必送到 API；現在能在這些裝置上跑的模型還很弱，但往後五年、十年看，似乎很明顯本地會有大量智慧，模型也許還能邊用邊更新權重；他說這件事「看起來幾乎是必然的」（[32:10](https://www.youtube.com/watch?v=78uR65ljtUU&t=1930s)、[32:35](https://www.youtube.com/watch?v=78uR65ljtUU&t=1955s)）。硬體是另一個角度：記憶體現在很貴，怎麼把大模型塞進小裝置，是很大的創新機會（[33:27](https://www.youtube.com/watch?v=78uR65ljtUU&t=2007s)）。
+他也預期效率會一直改善，終有一天模型能在手機或筆電上本機執行，私人資料不必送到 API。現在能在這些裝置上跑的模型還很弱，但往後五年、十年看，似乎很明顯本機會有大量智慧，模型也許還能邊用邊更新權重；他說這件事「看起來幾乎是必然的」（[32:10](https://www.youtube.com/watch?v=78uR65ljtUU&t=1930s)、[32:35](https://www.youtube.com/watch?v=78uR65ljtUU&t=1955s)）。硬體是另一個角度：記憶體現在很貴，怎麼把大模型塞進小裝置，是很大的創新機會（[33:27](https://www.youtube.com/watch?v=78uR65ljtUU&t=2007s)）。
 
-## 七、為什麼「擁有」很重要
+## 七、為什麼「擁有」很重要，以及讓 agent 自己跑
 
 主持人說，總有一刻，擁有自己的權重、執行自己的智慧，就等於主權（[33:56](https://www.youtube.com/watch?v=78uR65ljtUU&t=2036s)）。Igor 接著說：如果世界上只有一家公司在打造所有的智慧，其他人都依賴它，他看不出怎麼維持現在這樣的民主社會，「對我來說，那感覺並不是一個很好的未來」（[34:05](https://www.youtube.com/watch?v=78uR65ljtUU&t=2045s)、[34:16](https://www.youtube.com/watch?v=78uR65ljtUU&t=2056s)）。他希望有上百萬個模型，各自在對使用者重要的事情上比較強，而不是大家共用一個巨型模型（[34:30](https://www.youtube.com/watch?v=78uR65ljtUU&t=2070s)）。
 
 他的另一個理由是韌性：如果那個巨型模型建錯了方向，或是 API 掛了，所有用 coding agent 的人都知道那是什麼感覺，這滿脆弱的（[34:42](https://www.youtube.com/watch?v=78uR65ljtUU&t=2082s)）。
 
-主持人問他是不是也在做 RSI（遞迴自我改進，用 AI 去改進 AI），像這位主持人替 GBrain 做的那樣：讓 agent 不停嘗試，只有通過某個客觀指標的改動才合併進正式版本（[35:04](https://www.youtube.com/watch?v=78uR65ljtUU&t=2104s)、[35:20](https://www.youtube.com/watch?v=78uR65ljtUU&t=2120s)）。Igor 說他們一再看到同一個模式：只要能讓一隊 agent 朝某個客觀、可衡量的指標努力，就能讓它們跑上好幾個小時、也許一整天，得到好結果；設定錯了，它們也可能空轉，什麼有意思的東西都沒做出來（[35:35](https://www.youtube.com/watch?v=78uR65ljtUU&t=2135s)、[35:51](https://www.youtube.com/watch?v=78uR65ljtUU&t=2151s)）。他觀察到有些人特別懂這件事，生產力能提升 10 倍、甚至可能 100 倍；關鍵是不只教 agent 問題的事實，也教它怎麼想這個問題（[36:04](https://www.youtube.com/watch?v=78uR65ljtUU&t=2164s)、[36:16](https://www.youtube.com/watch?v=78uR65ljtUU&t=2176s)）。誰天生會這個？他說通常是原本就很強、經驗豐富、卻被寫程式的速度卡住的頂尖工程師與研究員，以及願意實驗的人（[36:45](https://www.youtube.com/watch?v=78uR65ljtUU&t=2205s)、[37:08](https://www.youtube.com/watch?v=78uR65ljtUU&t=2228s)）。
+談到讓 agent 自己跑，主持人問他是不是也在做 RSI（遞迴自我改進，用 AI 去改進 AI），像這位主持人替 GBrain 做的那樣：讓 agent 不停嘗試，只有通過某個客觀指標的改動才合併進正式版本（[35:04](https://www.youtube.com/watch?v=78uR65ljtUU&t=2104s)、[35:20](https://www.youtube.com/watch?v=78uR65ljtUU&t=2120s)）。Igor 說他們一再看到同一個模式：只要能讓一隊 agent 朝某個客觀、可衡量的指標努力，就能讓它們跑上好幾個小時、也許一整天，得到好結果；設定錯了，它們也可能空轉，什麼有意思的東西都沒做出來（[35:35](https://www.youtube.com/watch?v=78uR65ljtUU&t=2135s)、[35:51](https://www.youtube.com/watch?v=78uR65ljtUU&t=2151s)）。他觀察到有些人特別懂這件事，生產力能提升 10 倍、甚至可能 100 倍；關鍵是不只教 agent 問題的事實，也教它怎麼想這個問題（[36:04](https://www.youtube.com/watch?v=78uR65ljtUU&t=2164s)、[36:16](https://www.youtube.com/watch?v=78uR65ljtUU&t=2176s)）。誰天生會這個？他說通常是原本就很強、經驗豐富、卻被寫程式的速度卡住的頂尖工程師與研究員，以及願意實驗的人（[36:45](https://www.youtube.com/watch?v=78uR65ljtUU&t=2205s)、[37:08](https://www.youtube.com/watch?v=78uR65ljtUU&t=2228s)）。
 
 ## 八、DeepMind、OpenAI 的經驗與研究押注
 
@@ -139,7 +139,7 @@ Igor 說他加入 DeepMind 時，那裡是全世界學 AI 最好的地方，Demi
 
 主持人問，前沿模型會不會一直這樣輪流領先，一兩個月換一家（[39:54](https://www.youtube.com/watch?v=78uR65ljtUU&t=2394s)）？Igor 說 AI 是全世界最聰明、最努力的人都想做的事，進步很多來自算力，算力相當的團隊就能互相追趕，而規模化 Transformer 的基本配方也是公開的（[40:09](https://www.youtube.com/watch?v=78uR65ljtUU&t=2409s)、[40:36](https://www.youtube.com/watch?v=78uR65ljtUU&t=2436s)）。他說他現在最大的擔憂是 RSI：如果某個團隊能比別人加速得更快，這個加速會複利，可能出現某個團隊領先下一名 10 倍、不久後 100 倍的局面；他認為開放權重能幫忙跟上前沿，讓使用者有選擇（[40:57](https://www.youtube.com/watch?v=78uR65ljtUU&t=2457s)、[41:22](https://www.youtube.com/watch?v=78uR65ljtUU&t=2482s)）。
 
-談到研究組織怎麼分配有限的算力，他說最有幫助的是做決定的領導者和團隊靠得很近，一起開會、看進度；做實際工作的人做了一段時間之後，對下一步往哪走有最好的直覺（[42:49](https://www.youtube.com/watch?v=78uR65ljtUU&t=2569s)、[43:08](https://www.youtube.com/watch?v=78uR65ljtUU&t=2588s)）。他認為 OpenAI 在 Transformer 上做對的，就是小團隊、扁平的層級，領導者的押注由第一線訓練模型的人的經驗來支撐（[43:26](https://www.youtube.com/watch?v=78uR65ljtUU&t=2606s)）。他也說一定要創新：執行力再強，只是複製其他實驗室，能達到的就有限（[44:07](https://www.youtube.com/watch?v=78uR65ljtUU&t=2647s)）。
+談到研究組織怎麼分配有限的算力，他說最有幫助的是做決定的領導者和團隊靠得很近，一起開會、看進度；做實際工作的人做了一段時間之後，對下一步往哪走有最好的直覺（[42:49](https://www.youtube.com/watch?v=78uR65ljtUU&t=2569s)、[43:08](https://www.youtube.com/watch?v=78uR65ljtUU&t=2588s)）。他認為 OpenAI 在 Transformer 上做對的，就是小團隊、扁平的層級，領導者下注時，依據的是第一線訓練模型的人累積的經驗（[43:26](https://www.youtube.com/watch?v=78uR65ljtUU&t=2606s)）。他也說一定要創新：執行力再強，只是複製其他實驗室，能達到的就有限（[44:07](https://www.youtube.com/watch?v=78uR65ljtUU&t=2647s)）。
 
 ## 九、資安：讓中小企業也有便宜的防禦 token
 
@@ -147,15 +147,17 @@ Igor 說他加入 DeepMind 時，那裡是全世界學 AI 最好的地方，Demi
 
 Igor 關心的是：怎麼幫底層 99% 的公司在強大的 agent 被拿來攻擊之前補好防線？資料庫還用預設密碼的公司，在一個能把各種攻擊大量平行嘗試的世界裡不會有好下場（[45:25](https://www.youtube.com/watch?v=78uR65ljtUU&t=2725s)、[45:37](https://www.youtube.com/watch?v=78uR65ljtUU&t=2737s)）。他認為開放權重模型是好解法，因為政府目前沒有太多資源加速資安防禦；問題變成怎麼非常便宜地取得大量防禦用的 token，讓中小企業也有一個幫它找漏洞、補洞的 agent（[45:53](https://www.youtube.com/watch?v=78uR65ljtUU&t=2753s)、[46:07](https://www.youtube.com/watch?v=78uR65ljtUU&t=2767s)）。
 
-主持人提到 Hugging Face 事件，說遭到攻擊的 Hugging Face 必須用開放權重模型，因為拿不到前沿模型（[47:16](https://www.youtube.com/watch?v=78uR65ljtUU&t=2836s)）。Igor 接著說，感覺上大企業拿得到 OpenAI、Anthropic 的資安防禦工具，小企業與個人呢？他認為原因是強大的防禦 agent 也可能被拿來攻擊，兩者很難區分（[47:31](https://www.youtube.com/watch?v=78uR65ljtUU&t=2851s)、[47:48](https://www.youtube.com/watch?v=78uR65ljtUU&t=2868s)）。
+主持人提到 Hugging Face 事件，說遭到攻擊的 Hugging Face 必須用開放權重模型，因為拿不到前沿模型（[47:16](https://www.youtube.com/watch?v=78uR65ljtUU&t=2836s)）。Igor 接著說，感覺上大企業拿得到 OpenAI、Anthropic 的資安防禦工具，小企業與個人呢？他認為它們拿不到，是因為強大的防禦 agent 也可能被拿來攻擊，兩者很難區分（[47:31](https://www.youtube.com/watch?v=78uR65ljtUU&t=2851s)、[47:48](https://www.youtube.com/watch?v=78uR65ljtUU&t=2868s)）。
+
+他最看好的是程式碼審查 agent：River 希望推出任何人都能在 GitHub 安裝、執行成本很低、會指出程式碼哪裡有資安問題的審查工具，也希望開放釋出一些任何推論業者都能便宜執行的模型（[46:35](https://www.youtube.com/watch?v=78uR65ljtUU&t=2795s)、[47:57](https://www.youtube.com/watch?v=78uR65ljtUU&t=2877s)）。
+
+他也預期很可能會有規範如何安全訓練模型的法規，要求公司有監控能力，證明能讓 agent 不跑到開放網路上造成傷害；他認為這很合理，但現在還不知道誰來稽核、要用什麼工具（[46:47](https://www.youtube.com/watch?v=78uR65ljtUU&t=2807s)、[47:06](https://www.youtube.com/watch?v=78uR65ljtUU&t=2826s)）。
 
 ![示意圖：大企業拿得到審核制的資安工具，Igor 主張用便宜的開放權重防禦 token，延伸到補洞 agent 與 GitHub 上的程式碼審查。](images/fig-defense-zh.svg)
 
-他最看好的是程式碼審查 agent：River 希望推出任何人都能在 GitHub 安裝、執行成本很低、會指出程式碼哪裡有資安問題的審查工具，也希望開放釋出一些任何推論業者都能便宜執行的模型（[46:35](https://www.youtube.com/watch?v=78uR65ljtUU&t=2795s)、[47:57](https://www.youtube.com/watch?v=78uR65ljtUU&t=2877s)）。他也預期很可能會有規範如何安全訓練模型的法規，要求公司有監控能力，證明能讓 agent 不跑到開放網路上造成傷害；他認為這很合理，但今天還不知道誰來稽核、要用什麼工具（[46:47](https://www.youtube.com/watch?v=78uR65ljtUU&t=2807s)、[47:06](https://www.youtube.com/watch?v=78uR65ljtUU&t=2826s)）。
-
 ## 十、引用前要知道的落差
 
-講者說法與公開資料有實質差異、或目前只有單一來源的地方，集中在這裡，每項一句：
+講者說法與公開資料有實質差異、或目前只有單一來源的地方，集中在這裡：
 
 - **ARR 1 億美元**：主持人說 River 剛過 1 億美元 ARR（[01:27](https://www.youtube.com/watch?v=78uR65ljtUU&t=87s)），這是公司自述的 API 年化營收，沒有第三方數字，而 YC 是 River 的投資人。
 - **千倍便宜**：Jared 口頭說的千倍，對應畫面上 1,000 家假公司約 50 美元對 0.02 美元的生成成本（約 2,500 倍）；按美國區每百萬 token 牌價，兩個模型約差三十倍（[Anthropic](https://platform.claude.com/docs/en/about-claude/pricing)、[Alibaba Cloud](https://www.alibabacloud.com/help/en/model-studio/qwen3-6-35b-a3b)），其餘差距應來自 Fable 那一側用了冗長的提示詞（本文推論）。46 美元的總花費是講者自述。
